@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.streamlit/
+*.db
+*.log
+
+private_runs/
+.env.*
+!.env.example
+DEMO.md

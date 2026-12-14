@@ -1,0 +1,128 @@
+{
+  "summary": "Software Engineer in Remote returned 2 relevant postings across 2 identified employers. Comparable pay appears in 1 of these ads.",
+  "insights": [
+    {
+      "finding": "2 relevant ads, 2 posted in the last 7 days.",
+      "confidence": "Low",
+      "postings": 2
+    },
+    {
+      "finding": "Leading employers — Climavision (1), 6sense (1).",
+      "confidence": "Low",
+      "postings": 2
+    },
+    {
+      "finding": "1/2 ads disclose a complete structured range (50%) before currency and period checks.",
+      "confidence": "Low",
+      "postings": 2
+    },
+    {
+      "finding": "1/2 usable pay disclosures (50%). Median USD 137,500. Too few observations for a useful interval.",
+      "confidence": "Low",
+      "postings": 1
+    },
+    {
+      "finding": "AWS appears in 2 of 2 ads.",
+      "confidence": "Low",
+      "postings": 2
+    },
+    {
+      "finding": "Python appears in 2 of 2 ads.",
+      "confidence": "Low",
+      "postings": 2
+    },
+    {
+      "finding": ".NET appears in 1 of 2 ads.",
+      "confidence": "Low",
+      "postings": 1
+    },
+    {
+      "finding": "Azure appears in 1 of 2 ads.",
+      "confidence": "Low",
+      "postings": 1
+    },
+    {
+      "finding": "C# appears in 1 of 2 ads.",
+      "confidence": "Low",
+      "postings": 1
+    }
+  ],
+  "recommendations": {
+    "title": "Software Engineer",
+    "salary_band": "Collect more comparable salaries before setting a band",
+    "skills": [
+      "AWS",
+      "Python",
+      ".NET",
+      "Azure",
+      "C#"
+    ]
+  },
+  "outlook": "Competitive",
+  "reason": "Insufficient evidence to infer ease of hiring. Use a cautious planning default.",
+  "run_notes": [
+    "Replay · observed 2026-12-14 · target 20 · 2 analysed",
+    "Q: Which specialty? Enter the complete title, such as Software Engineer. A: Software Engineer",
+    "Q: Which city, or do you mean the whole region? Enter the full scope. A: Remote",
+    "Details — none. Country — us.",
+    "Remote OK · pass 1 · 14 days · ['Software Engineer'] · 2 new ads",
+    "2 relevant cumulatively.",
+    "Remote OK · pass 2 · 30 days · ['Software Engineer'] · 0 new ads",
+    "2 relevant cumulatively.",
+    "Remote OK · pass 3 · 90 days · ['Software Engineer'] · 0 new ads",
+    "2 relevant cumulatively.",
+    "Sample only. Remote includes geographic restrictions. Dates use the source posting date.",
+    "Pay uses complete, non-predicted structured ranges in the selected currency. Annual midpoint assumed unless labelled. Hourly × 2,080. No FX or text-only pay.",
+    "Outlook estimates competition from observed ads. Talent supply is unknown.",
+    "Selected Remote OK facts and manually indexed skills. No model or network calls.",
+    "Below target after two expansions. Validate before making a hiring decision."
+  ],
+  "evidence": [
+    {
+      "title": "Senior Software Engineer (Backend, C#/.NET)",
+      "company": "Climavision",
+      "location": "US Only",
+      "date": "2026-12-11",
+      "url": "https://remoteok.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
+      "excerpt": "C# .NET Azure Docker AWS Python",
+      "low": 115000.0,
+      "high": 160000.0,
+      "currency": "USD",
+      "period": "annual",
+      "predicted": false,
+      "skills": [
+        ".NET",
+        "AWS",
+        "Azure",
+        "C#",
+        "Docker",
+        "Python"
+      ],
+      "annual_midpoint": 137500.0,
+      "method": "snapshot"
+    },
+    {
+      "title": "Staff Software Engineer - Data Platform & Entity Resolution",
+      "company": "6sense",
+      "location": "US Only",
+      "date": "2026-12-10",
+      "url": "https://remoteok.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
+      "excerpt": "Python Java SQL AWS Redis Elasticsearch",
+      "low": 0.0,
+      "high": 0.0,
+      "currency": "USD",
+      "period": "annual",
+      "predicted": false,
+      "skills": [
+        "AWS",
+        "Elasticsearch",
+        "Java",
+        "Python",
+        "Redis",
+        "SQL"
+      ],
+      "annual_midpoint": null,
+      "method": "snapshot"
+    }
+  ]
+}

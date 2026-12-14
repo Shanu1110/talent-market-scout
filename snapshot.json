@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Staff Software Engineer - Data Platform & Entity Resolution",
+    "company": "6sense",
+    "location": "US Only",
+    "date": "2026-12-10",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
+    "low": 0,
+    "high": 0,
+    "excerpt": "Python Java SQL AWS Redis Elasticsearch"
+  },
+  {
+    "title": "Sr. Financial Analyst",
+    "company": "EVERSANA",
+    "location": "US Only",
+    "date": "2026-12-10",
+    "url": "https://remoteOK.com/remote-jobs/remote-sr-financial-analyst-eversana-1138843",
+    "low": 86000,
+    "high": 100000,
+    "excerpt": "forecasting Excel Power BI budgeting"
+  },
+  {
+    "title": "Financial Analyst",
+    "company": "Transfr",
+    "location": "Unspecified",
+    "date": "2026-12-10",
+    "url": "https://remoteOK.com/remote-jobs/remote-financial-analyst-transfr-1138847",
+    "low": 80000,
+    "high": 100000,
+    "excerpt": "forecasting budgeting SQL Excel"
+  },
+  {
+    "title": "Senior Software Engineer (Backend, C#/.NET)",
+    "company": "Climavision",
+    "location": "US Only",
+    "date": "2026-12-11",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
+    "low": 115000,
+    "high": 160000,
+    "excerpt": "C# .NET Azure Docker AWS Python"
+  },
+  {
+    "title": "Senior Backend Engineer, GitLab Orbit",
+    "company": "GitLab",
+    "location": "UK Only",
+    "date": "2026-12-13",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905",
+    "low": 0,
+    "high": 0,
+    "excerpt": "Rust ClickHouse Rails Ruby Go"
+  },
+  {
+    "title": "Staff Backend Engineer, Unified Search and Query API",
+    "company": "GitLab",
+    "location": "US Only",
+    "date": "2026-12-13",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907",
+    "low": 0,
+    "high": 0,
+    "excerpt": "Elasticsearch ClickHouse Ruby Rails Go Kubernetes"
+  }
+]

@@ -1,0 +1,122 @@
+{
+  "summary": "Financial Analyst in Remote returned 2 relevant postings across 2 identified employers. Comparable pay appears in 2 of these ads.",
+  "insights": [
+    {
+      "finding": "2 relevant ads, 2 posted in the last 7 days.",
+      "confidence": "Low",
+      "postings": 2
+    },
+    {
+      "finding": "Leading employers — Transfr (1), EVERSANA (1).",
+      "confidence": "Low",
+      "postings": 2
+    },
+    {
+      "finding": "2/2 ads disclose a complete structured range (100%) before currency and period checks.",
+      "confidence": "Low",
+      "postings": 2
+    },
+    {
+      "finding": "2/2 usable pay disclosures (100%). Median USD 91,500. Middle 50% — USD 90,750–92,250 per year.",
+      "confidence": "Low",
+      "postings": 2
+    },
+    {
+      "finding": "Excel appears in 2 of 2 ads.",
+      "confidence": "Low",
+      "postings": 2
+    },
+    {
+      "finding": "budgeting appears in 2 of 2 ads.",
+      "confidence": "Low",
+      "postings": 2
+    },
+    {
+      "finding": "forecasting appears in 2 of 2 ads.",
+      "confidence": "Low",
+      "postings": 2
+    },
+    {
+      "finding": "SQL appears in 1 of 2 ads.",
+      "confidence": "Low",
+      "postings": 1
+    },
+    {
+      "finding": "Power BI appears in 1 of 2 ads.",
+      "confidence": "Low",
+      "postings": 1
+    }
+  ],
+  "recommendations": {
+    "title": "Financial Analyst",
+    "salary_band": "USD 90,750–92,250 per year (provisional)",
+    "skills": [
+      "Excel",
+      "budgeting",
+      "forecasting",
+      "SQL",
+      "Power BI"
+    ]
+  },
+  "outlook": "Competitive",
+  "reason": "Insufficient evidence to infer ease of hiring. Use a cautious planning default.",
+  "run_notes": [
+    "Replay · observed 2026-12-14 · target 20 · 2 analysed",
+    "Details — none. Country — us.",
+    "Remote OK · pass 1 · 14 days · ['Financial Analyst'] · 2 new ads",
+    "2 relevant cumulatively.",
+    "Remote OK · pass 2 · 30 days · ['Financial Analyst'] · 0 new ads",
+    "2 relevant cumulatively.",
+    "Remote OK · pass 3 · 90 days · ['Financial Analyst'] · 0 new ads",
+    "2 relevant cumulatively.",
+    "Sample only. Remote includes geographic restrictions. Dates use the source posting date.",
+    "Pay uses complete, non-predicted structured ranges in the selected currency. Annual midpoint assumed unless labelled. Hourly × 2,080. No FX or text-only pay.",
+    "Outlook estimates competition from observed ads. Talent supply is unknown.",
+    "Selected Remote OK facts and manually indexed skills. No model or network calls.",
+    "Below target after two expansions. Validate before making a hiring decision."
+  ],
+  "evidence": [
+    {
+      "title": "Financial Analyst",
+      "company": "Transfr",
+      "location": "Unspecified",
+      "date": "2026-12-10",
+      "url": "https://remoteok.com/remote-jobs/remote-financial-analyst-transfr-1138847",
+      "excerpt": "forecasting budgeting SQL Excel",
+      "low": 80000.0,
+      "high": 100000.0,
+      "currency": "USD",
+      "period": "annual",
+      "predicted": false,
+      "skills": [
+        "Excel",
+        "SQL",
+        "budgeting",
+        "forecasting"
+      ],
+      "annual_midpoint": 90000.0,
+      "method": "snapshot"
+    },
+    {
+      "title": "Sr. Financial Analyst",
+      "company": "EVERSANA",
+      "location": "US Only",
+      "date": "2026-12-10",
+      "url": "https://remoteok.com/remote-jobs/remote-sr-financial-analyst-eversana-1138843",
+      "excerpt": "forecasting Excel Power BI budgeting",
+      "low": 86000.0,
+      "high": 100000.0,
+      "currency": "USD",
+      "period": "annual",
+      "predicted": false,
+      "skills": [
+        "Excel",
+        "Power BI",
+        "budgeting",
+        "forecasting"
+      ],
+      "annual_midpoint": 93000.0,
+      "method": "snapshot"
+    }
+  ]
+}
