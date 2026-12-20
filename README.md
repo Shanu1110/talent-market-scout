@@ -1,10 +1,25 @@
 # Talent Market Scout
 
-[![Verify scout](https://github.com/Shanu1110/talent-market-scout/actions/workflows/check.yml/badge.svg)](https://github.com/Shanu1110/talent-market-scout/actions/workflows/check.yml)
+Compare hiring demand and disclosed pay across job ads. The agent asks for clarification when a job title is ambiguous and flags thin evidence before suggesting a salary range.
 
-**[Open the app](https://shanu-talent-scout.streamlit.app/)** · [Design write-up](WRITEUP.md) · [Workflow diagram](#graph) · [Run locally](#start-locally)
+**[Launch Streamlit](https://shanu-talent-scout.streamlit.app/)** · **[Interactive walkthrough](https://shanu1110.github.io/Portfolio-Shanu/demos/#scout)** · [Engineering decisions](#engineering-decisions) · [Test evidence](#test-evidence) · [![CI](https://github.com/Shanu1110/talent-market-scout/actions/workflows/check.yml/badge.svg)](https://github.com/Shanu1110/talent-market-scout/actions/workflows/check.yml)
 
-Enter a job title and location to compare hiring activity, skills and disclosed pay. Each brief links findings to job ads and explains when the evidence is too thin to recommend a salary band.
+[![Talent Market Scout portfolio walkthrough](https://raw.githubusercontent.com/Shanu1110/Shanu1110/565ebdc1edb3c3e1246a00e0241858684d1cdcb6/previews/scout.png)](https://shanu1110.github.io/Portfolio-Shanu/demos/#scout)
+
+## Engineering decisions
+
+- **Pause before fetching.** A reviewer can refine an ambiguous search before it consumes job API requests. A browser reload can lose an in-memory pause.
+- **Separate calculation from narration.** Inspect the [saved salary brief](samples/clear/brief.md) alongside its [structured evidence](samples/clear/brief.json). Two comparable postings are useful for checking the calculation and too few to establish a market rate.
+- **Replay first.** Saved data makes the workflow repeatable. Live job availability and provider latency vary.
+
+
+## Test evidence
+
+[GitHub Actions run](https://github.com/Shanu1110/talent-market-scout/actions/runs/50651558589) · **30 tests passed** · 95% statement coverage of `agent.py`. The run includes a downloadable JUnit report. Coverage applies only to the named code.
+
+Run `python -m pytest -q` after [local setup](#start-locally). CI also regenerates the sample reports and checks for changes. The [integration suite](test_integration.py) simulates provider responses. It does not measure live model accuracy or cost.
+
+[Design write-up](WRITEUP.md) · [Workflow diagram](#graph)
 
 ## Review in two minutes
 
